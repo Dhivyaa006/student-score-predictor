@@ -1,2 +1,20 @@
-# student-score-predictor
-Student Score Predictor is a beginner-friendly machine learning project that predicts exam scores based on study hours using Linear Regression. It demonstrates data analysis, model training, and visualization, helping users understand how input features influence predictions in a simple ML workflow.
+# Student Score Predictor
+
+This is a simple Machine Learning project that predicts student scores based on study hours using Linear Regression.
+
+## Features
+- Predicts score based on input hours
+- Visualizes regression line
+
+## Technologies Used
+- Python
+- Scikit-learn
+- Pandas
+- Matplotlib
+
+## How to Run
+1. Install requirements:
+   pip install -r requirements.txt
+
+2. Run:
+   python main.py

@@ -15,10 +15,10 @@ This is a beginner Machine Learning project that predicts student scores based o
 - Scikit-learn
 
 ## 📊 Output
-(Add your output screenshot here)
+![Screenshot 2026-04-29 200338.png](../../OneDrive/Pictures/Screenshots/Screenshot%202026-04-29%20200338.png)
 
 ## 📈 Graph
-(Add your graph image here)
+![Screenshot 2026-04-29 200428.png](../../OneDrive/Pictures/Screenshots/Screenshot%202026-04-29%20200428.png)
 
 ## 🚀 How to Run
 1. Install required libraries:
